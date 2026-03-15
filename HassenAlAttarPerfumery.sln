@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HassenAlAttarPerfumery.API", "HassenAlAttarPerfumery.API\HassenAlAttarPerfumery.API.csproj", "{18DDF2A0-DEA6-457E-BB60-509A480A3572}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HassenAlAttarPerfumery.Core", "HassenAlAttarPerfumery.Core\HassenAlAttarPerfumery.Core.csproj", "{01CAE81F-D8B6-4F89-B3EC-4D8765DEBDE9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HassenAlAttarPerfumery.Services", "HassenAlAttarPerfumery.Services\HassenAlAttarPerfumery.Services.csproj", "{F6664495-386C-46D8-8F9D-404154C5C734}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HassenAlAttarPerfumery.Repository", "HassenAlAttarPerfumery.Repository\HassenAlAttarPerfumery.Repository.csproj", "{F7415755-9E10-4E93-831A-9929DB5D7315}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HassenAlAttarPerfumery.Shared", "HassenAlAttarPerfumery.Shared\HassenAlAttarPerfumery.Shared.csproj", "{7903259C-049A-453A-8AC0-C62EF86220F9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{18DDF2A0-DEA6-457E-BB60-509A480A3572}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18DDF2A0-DEA6-457E-BB60-509A480A3572}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18DDF2A0-DEA6-457E-BB60-509A480A3572}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18DDF2A0-DEA6-457E-BB60-509A480A3572}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01CAE81F-D8B6-4F89-B3EC-4D8765DEBDE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01CAE81F-D8B6-4F89-B3EC-4D8765DEBDE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01CAE81F-D8B6-4F89-B3EC-4D8765DEBDE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01CAE81F-D8B6-4F89-B3EC-4D8765DEBDE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6664495-386C-46D8-8F9D-404154C5C734}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6664495-386C-46D8-8F9D-404154C5C734}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6664495-386C-46D8-8F9D-404154C5C734}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6664495-386C-46D8-8F9D-404154C5C734}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7415755-9E10-4E93-831A-9929DB5D7315}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7415755-9E10-4E93-831A-9929DB5D7315}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7415755-9E10-4E93-831A-9929DB5D7315}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7415755-9E10-4E93-831A-9929DB5D7315}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7903259C-049A-453A-8AC0-C62EF86220F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7903259C-049A-453A-8AC0-C62EF86220F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7903259C-049A-453A-8AC0-C62EF86220F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7903259C-049A-453A-8AC0-C62EF86220F9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D7CB2023-D5AD-4ABB-B87D-0DCBB3C806AA}
+	EndGlobalSection
+EndGlobal
