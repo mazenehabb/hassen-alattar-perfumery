@@ -1,5 +1,4 @@
-﻿// ملف: CategoryDtos/CategoryDto.cs
-namespace HassenAlAttarPerfumery.Shared.CategoryDtos
+﻿namespace HassenAlAttarPerfumery.Shared.CategoryDtos
 {
     public class CategoryDto
     {
@@ -10,5 +9,8 @@ namespace HassenAlAttarPerfumery.Shared.CategoryDtos
         public int? ParentCategoryId { get; set; }
         public string? ParentCategoryName { get; set; }
         public List<CategoryDto> SubCategories { get; set; } = new();
+
+        // للتصنيفات الفرعية بدون Products عشان نقلل الحجم
+        public int ProductsCount { get; set; }
     }
 }

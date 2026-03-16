@@ -1,5 +1,4 @@
-﻿// ملف: Repositories/UnitOfWork.cs
-using HassenAlAttarPerfumery.Core.Entities;
+﻿using HassenAlAttarPerfumery.Core.Entities;
 using HassenAlAttarPerfumery.Repository.Data;
 using HassenAlAttarPerfumery.Repository.Interfaces;
 using Microsoft.EntityFrameworkCore.Storage;
@@ -15,6 +14,7 @@ namespace HassenAlAttarPerfumery.Repository.Repositories
 
         // الـ Repositories الخاصة
         private IProductRepository? _productRepository;
+        private IOrderRepository? _orderRepository;  // جديد
 
         public UnitOfWork(ApplicationDbContext context)
         {
@@ -22,9 +22,13 @@ namespace HassenAlAttarPerfumery.Repository.Repositories
             _repositories = new ConcurrentDictionary<string, object>();
         }
 
-        // Property للـ Product Repository
+        // Product Repository
         public IProductRepository Products =>
             _productRepository ??= new ProductRepository(_context);
+
+        // Order Repository - جديد
+        public IOrderRepository Orders =>
+            _orderRepository ??= new OrderRepository(_context);
 
         // الـ Generic Repository
         public IGenericRepository<T> Repository<T>() where T : BaseEntity
